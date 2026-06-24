@@ -1,6 +1,4 @@
-# Bubble-Sort
-# Bubble Sort - Python
-
+# Bubble-Sort Python
 def bubble_sort(arr):
     n = len(arr)
     
